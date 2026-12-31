@@ -56,7 +56,6 @@ export const projects: Project[] = [
   },
   {
     id: "govtech",
-    repo: "https://github.com/domfelipe/domcodosul-govtech",
     tags: ["TanStack Start", "Supabase", "Cloudflare"],
   },
   {
